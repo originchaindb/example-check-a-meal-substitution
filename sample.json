@@ -1,0 +1,22 @@
+[
+  {
+    "id": "Pasta",
+    "backup": "Rice",
+    "diet": "Plant"
+  },
+  {
+    "id": "Rice",
+    "backup": null,
+    "diet": "Plant"
+  },
+  {
+    "id": "Soup",
+    "backup": "Fish",
+    "diet": "Plant"
+  },
+  {
+    "id": "Fish",
+    "backup": null,
+    "diet": "Mixed"
+  }
+]

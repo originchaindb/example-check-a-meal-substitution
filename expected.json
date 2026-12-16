@@ -1,0 +1,18 @@
+[
+  [
+    {
+      "id": "Pasta",
+      "backup": "Rice"
+    },
+    {
+      "id": "Soup",
+      "backup": "Fish"
+    }
+  ],
+  [
+    {
+      "a.id": "Soup",
+      "b.id": "Fish"
+    }
+  ]
+]
