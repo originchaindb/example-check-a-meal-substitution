@@ -1,6 +1,6 @@
 # Check a meal substitution
 
-**Railway catering** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3204) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#check-a-meal-substitution)
+**Railway catering** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3204)
 
 **Does the replacement match the menu label?** A train menu lists a backup when a dish sells out. Staff need a review list when the substitute changes the advertised food category.
 
